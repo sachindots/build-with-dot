@@ -1,0 +1,36 @@
+{
+ "model": "allenai/Molmo3-4B",
+ "quant": "bitsandbytes 4-bit nf4 for the language model; vision + heads bf16",
+ "load_s": 25.8,
+ "vram_gb": 4.52,
+ "runs": {
+  "handles": {
+   "prompt": "Point to the kettle handles and tell me how far each is from the camera.",
+   "seconds": 16.4,
+   "answer": {
+    "text": "",
+    "multi_modal": [],
+    "type": "text"
+   }
+  },
+  "kettles": {
+   "prompt": "Point to each kettle and tell me how far each is from the camera.",
+   "seconds": 19.0,
+   "answer": {
+    "text": "",
+    "multi_modal": [],
+    "type": "text"
+   }
+  },
+  "spoon": {
+   "prompt": "Point to the spoon.",
+   "seconds": 17.8,
+   "answer": {
+    "text": "",
+    "multi_modal": [],
+    "type": "text"
+   }
+  }
+ },
+ "vram_peak_gb": 5.76
+}

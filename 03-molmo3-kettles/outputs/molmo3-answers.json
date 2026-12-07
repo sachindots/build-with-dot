@@ -1,0 +1,106 @@
+{
+ "model": "allenai/Molmo3-4B",
+ "quant": "bf16, split GPU 4 GiB + CPU RAM (accelerate offload)",
+ "load_s": 22.5,
+ "vram_gb": 3.4,
+ "runs": {
+  "handles": {
+   "prompt": "Point to the kettle handles and tell me how far each is from the camera.",
+   "seconds": 78.4,
+   "answer": {
+    "text": "<points3d id=\"1\">kettle handles</points3d>",
+    "multi_modal": [
+     {
+      "coordinates": [
+       {
+        "mm_ix": 0,
+        "x": 1671.4285714285716,
+        "y": 73.27173913043478,
+        "depth": 0.69,
+        "x_norm": 0.8705357142857143,
+        "y_norm": 0.057065217391304345
+       },
+       {
+        "mm_ix": 0,
+        "x": 1642.8571428571427,
+        "y": 226.79347826086956,
+        "depth": 0.54,
+        "x_norm": 0.8556547619047618,
+        "y_norm": 0.1766304347826087
+       }
+      ],
+      "label": "kettle handles",
+      "confidence": 0.9962380100041628,
+      "type": "points_3d",
+      "grounding_id": 1,
+      "text": "<points3d coords=\"<|PATCH_274|><|SUBPATCH_1|><|LOC_2|>1 1 0.69<|PATCH_399|><|SUBPATCH_1|><|LOC_12|>2 1 0.54<|PATCH_32768|>\">kettle handles</points3d>"
+     }
+    ],
+    "type": "text"
+   }
+  },
+  "kettles": {
+   "prompt": "Point to each kettle and tell me how far each is from the camera.",
+   "seconds": 49.4,
+   "answer": {
+    "text": "<points3d id=\"1\">kettle</points3d>",
+    "multi_modal": [
+     {
+      "coordinates": [
+       {
+        "mm_ix": 0,
+        "x": 1442.857142857143,
+        "y": 247.72826086956522,
+        "depth": 0.68,
+        "x_norm": 0.7514880952380952,
+        "y_norm": 0.19293478260869565
+       },
+       {
+        "mm_ix": 0,
+        "x": 1368.5714285714287,
+        "y": 708.2934782608695,
+        "depth": 0.41,
+        "x_norm": 0.7127976190476191,
+        "y_norm": 0.5516304347826086
+       }
+      ],
+      "label": "kettle",
+      "confidence": 0.9279548153281212,
+      "type": "points_3d",
+      "grounding_id": 1,
+      "text": "<points3d coords=\"<|PATCH_395|><|SUBPATCH_1|><|LOC_3|>1 1 0.68<|PATCH_729|><|SUBPATCH_3|><|LOC_13|>2 1 0.41<|PATCH_32768|>\">kettle</points3d>"
+     }
+    ],
+    "type": "text"
+   }
+  },
+  "spoon": {
+   "prompt": "Point to the spoon.",
+   "seconds": 20.9,
+   "answer": {
+    "text": "<points id=\"1\">spoon</points>",
+    "multi_modal": [
+     {
+      "coordinates": [
+       {
+        "mm_ix": 0,
+        "x": 654.2857142857143,
+        "y": 408.22826086956525,
+        "x_norm": 0.34077380952380953,
+        "y_norm": 0.3179347826086957
+       }
+      ],
+      "label": "spoon",
+      "confidence": 0.9971635898109525,
+      "ordered": false,
+      "type": "points",
+      "grounding_id": 1,
+      "text": "<points coords=\"<|PATCH_504|><|SUBPATCH_0|><|LOC_10|>1<|PATCH_32768|>\">spoon</points>"
+     }
+    ],
+    "type": "text"
+   }
+  }
+ },
+ "vram_peak_gb": 4.59
+}
