@@ -1,0 +1,5 @@
+- Machine learning models learn patterns from labeled examples rather than following hard-coded rules by comparing their guesses to actual answers and adjusting internal weights via the "loss" function.
+- Data is split into training (for learning), validation (for monitoring progress during building), and test sets (for final, unbiased evaluation on unseen data).
+- Overfitting occurs when a model memorizes training noise instead of general patterns (indicated by better training but worse validation scores) and can be fixed with regularization or simpler models, whereas underfitting happens when the model is too simple to capture patterns.
+- High-quality data—including proper cleaning, handling missing values, and avoiding label errors—is far more critical than model complexity because most of a real project's time is spent preparing data rather than choosing algorithms.
+- Model performance must be validated against a simple baseline (like predicting the most common class) to ensure it actually improves upon a trivial solution before considering it useful.

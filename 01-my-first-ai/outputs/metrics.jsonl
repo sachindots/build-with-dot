@@ -1,0 +1,4 @@
+{"file": "notes.txt", "chars": 2428, "load_s": 3.11, "prompt_tokens_seen": 523, "prompt_eval_s": 0.36, "output_tokens": 225, "gen_tok_per_s": 71.2, "total_s": 6.64}
+{"file": "notes.txt", "chars": 2428, "load_s": 0.0, "prompt_tokens_seen": 523, "prompt_eval_s": 0.07, "output_tokens": 196, "gen_tok_per_s": 71.2, "total_s": 2.83}
+{"file": "long.txt", "chars": 144600, "load_s": 0.0, "prompt_tokens_seen": 2050, "prompt_eval_s": 1.03, "output_tokens": 566, "gen_tok_per_s": 69.4, "total_s": 9.45}
+long.txt real token count: 37957

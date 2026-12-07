@@ -1,0 +1,17 @@
+Study notes: How a machine learning model learns (week 1)
+
+A machine learning model is a program that learns patterns from examples instead of following rules a person wrote by hand. If you want a program that spots spam emails, you don't write "if the email says FREE MONEY, it's spam". You show the model thousands of emails that are already labelled spam or not spam, and it works out the patterns itself.
+
+Training is the learning part. The model makes a guess for each example, compares the guess with the right answer, and measures how wrong it was. That measure is called the loss. Then it nudges its internal numbers, called weights or parameters, a tiny bit in the direction that makes the loss smaller. It repeats this thousands or millions of times. Each full pass over the training data is called an epoch.
+
+The data is split into parts before training. The training set is what the model learns from. The validation set is used while building the model, to compare settings and catch problems early. The test set is kept aside until the very end and used once, to get an honest score on data the model has never seen.
+
+Overfitting is the most common beginner problem. It happens when the model memorises the training examples, including their noise, instead of learning the general pattern. You can spot it when the training score keeps getting better but the validation score gets worse. Fixes include using more data, using a simpler model, stopping training earlier, or adding regularisation, which gently punishes the model for being too complicated.
+
+Underfitting is the opposite. The model is too simple to capture the pattern, so it does badly on both training and validation data. The fix is usually a more powerful model, better features, or training for longer.
+
+Good data matters more than a clever model. Missing values, duplicate rows, wrong labels and data that does not match the real world will all hurt the result. Most of the time on a real project goes into collecting, cleaning and checking data, not into choosing the model.
+
+Finally, a model's score only means something if you know what it is being compared with. Always compare against a simple baseline first, for example "always predict the most common answer". If your model can't beat the baseline, it hasn't learned anything useful yet.
+
+To do this week: install Python with uv, set up Git, and try one small model on a public dataset.

@@ -1,0 +1,5 @@
+*   **Learning Mechanism**: Instead of following hardcoded rules, machine learning models identify patterns by analyzing labeled examples (e.g., spam vs. not spam) through a process called training.
+*   **The Training Loop**: The model makes guesses, calculates the error (loss), and iteratively adjusts its internal parameters (weights) to minimize that loss over thousands of epochs.
+*   **Data Strategy**: Successful training requires splitting data into distinct sets: a training set for learning, a validation set for monitoring during development, and a separate test set for final performance evaluation.
+*   **Avoiding Bias**: It is crucial to distinguish between overfitting (memorizing noise, fixing with regularization or simpler models) and underfitting (missing patterns, fixing with more complex models).
+*   **Core Principles & Best Practices**: Data quality often outweighs model cleverness; always compare results against a simple baseline, and focus heavily on data collection and cleaning rather than just model architecture.

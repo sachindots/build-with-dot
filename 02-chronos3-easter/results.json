@@ -1,0 +1,55 @@
+{
+  "dataset": "GB National Demand (ND), daily mean of half-hourly values, GW",
+  "source": "NESO Historic Demand Data, https://www.neso.energy/data-portal/historic-demand-data",
+  "source_files": [
+    "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/bf5ab335-9b40-4ea4-b93a-ab4af7bce003/download/demanddata_2023.csv",
+    "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/f6d02c0f-957b-48cb-82ee-09003f2ba759/download/demanddata_2024.csv",
+    "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/b2bde559-3455-4021-b179-dfe60c0337b0/download/demanddata_2025.csv"
+  ],
+  "licence": "NESO Open Data Licence, https://www.neso.energy/data-portal/neso-open-licence",
+  "context": "2023-01-01 to 2025-04-13 (834 days)",
+  "held_out_window": "2025-04-14 to 2025-04-27 (14 days)",
+  "events": {
+    "Good Friday": "2025-04-18",
+    "Easter Monday": "2025-04-21"
+  },
+  "model": "amazon/chronos-3-base",
+  "chronos_forecasting_version": "3.0.0",
+  "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "runtime_seconds": {
+    "numbers_only": 1.5,
+    "with_note": 2.5
+  },
+  "a_numbers_only": {
+    "MAE_GW": 1.0,
+    "MAPE_pct": 4.328,
+    "abs_error_Good_Friday_GW": 1.536,
+    "abs_error_Easter_Monday_GW": 1.414
+  },
+  "b_with_note": {
+    "MAE_GW": 1.037,
+    "MAPE_pct": 4.481,
+    "abs_error_Good_Friday_GW": 1.466,
+    "abs_error_Easter_Monday_GW": 2.106
+  },
+  "note": "Easter 2025 in Great Britain: Good Friday (18 April) and Easter Monday (21 April) are bank holidays, so offices, schools and factories close and electricity demand drops on those two days. Last Easter (2024) daily demand was about 0.6 GW below a normal day on Good Friday and about 3.8 GW below on Easter Monday.",
+  "note_translation": {
+    "how": "Written by Claude from chronos' v1 translation prompt instead of BedrockTranslator (no AWS); checked and converted by chronos' own reply reader. Saved in note_translation.json.",
+    "statements": [
+      {
+        "type": "jump",
+        "episodes": [
+          [
+            7,
+            7
+          ]
+        ],
+        "sentence": "a one-off negative shock, at 7 steps into the forecast window, a one-step impulse, with a peak height around 0.19 of the context range."
+      }
+    ],
+    "unplaced_events": [
+      "Good Friday: drop below the negligible size"
+    ]
+  },
+  "metric_note": "MAE and MAPE of the median forecast over all 14 held-out days; lower is better."
+}
