@@ -38,12 +38,11 @@ uv run summarize.py notes.txt
 
 What happened when we fed it a whole book (*Alice in Wonderland*, ~38,000 tokens):
 
-```mermaid
-flowchart LR
-    A[Whole book] -->|plain script| B[Model reads only<br>the last ~2,000 tokens]
-    B --> C[❌ Summary of the ending only<br>and no warning]
-    A -->|map-reduce| D[25 pieces] --> E[5 summaries] --> F[2 summaries] --> G[✅ Whole story<br>33 calls · ~6 min]
-```
+| Approach | What the model saw | Result | Time |
+|---|---|---|:-:|
+| ❌ Plain script | only the last ~2,000 tokens | summary of the ending, no warning | 3 s |
+| ❌ Map-reduce, 1 combine step | every piece, but the combine step got cut | made things up | 4.5 min |
+| ✅ Map-reduce, repeat until it fits | 25 → 5 → 2 pieces → 1 | whole story, start to finish | ~6 min |
 
 ➡️ [Full walkthrough](01-my-first-ai/) · [Setup commands](01-my-first-ai/SETUP.md) · [Real outputs](01-my-first-ai/outputs/)
 </details>
